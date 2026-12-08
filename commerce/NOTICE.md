@@ -12,7 +12,7 @@ The Commerce Orders reference ontology draws on the following sources and is not
 - **Universal Commerce Protocol (UCP).** Copyright 2026 UCP Authors. Apache License 2.0. <https://github.com/universal-commerce-protocol/ucp>. The order, line item, expectation, fulfilment event and adjustment structures, field names and status values are adapted from the UCP schemas.
 - **Order Network eXchange (onX) reference schemas.** Copyright (c) 2025 Commerce Operations Foundation. MIT License. <https://github.com/commerce-operations-foundation/mcp-reference-server>. The customer, return and inventory entities and their field names are adapted from the onX schemas. Field names are kept as aliases.
 - **GS1 Web Vocabulary.** Apache License 2.0. <https://ref.gs1.org/voc/>. The product identity approach (GTIN) follows GS1; referenced by concept only.
-- **schema.org.** <https://schema.org/docs/terms.html>. `Address` and `ProductVariant` link to the PostalAddress and Product terms; no definitions or text are copied.
+- **schema.org.** Creative Commons Attribution-ShareAlike 3.0 licence, credited to the schema.org community and its sponsors. <https://schema.org/docs/terms.html>. `Address` and `ProductVariant` link to the PostalAddress and Product terms; no definitions or text are copied.
 - **Neo4j Ontology Graph Specification.** Apache License 2.0. <https://github.com/neo4j/ontology-graph-spec>. The reference ontology is written in this format.
 
 The `Payment` entity is original to this reference ontology; neither UCP nor onX defines it.
