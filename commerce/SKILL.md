@@ -3,7 +3,7 @@ name: commerce
 description: Reference ontology and Cypher patterns for ecommerce order data - orders and lines, customers, delivery promises versus fulfilment events, adjustments and returns, payments and stock. Use to reconcile order totals, quantities and payments, find overdue or over-shipped lines, compare carriers, and spot return, refund and stock problems.
 metadata:
   neo4j-card-title: Commerce Orders
-  neo4j-card-category: General
+  neo4j-card-category: Commerce
   neo4j-card-description: Connect orders, fulfilment, returns, payments and stock to reconcile what was sold, shipped, refunded and paid.
 ---
 
